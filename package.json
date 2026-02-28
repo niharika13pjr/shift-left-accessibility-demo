@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "test:a11y": "playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.1",
+    "@playwright/test": "^1.58.2",
+    "axe-core": "^4.11.1"
+  }
+}

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Accessibility Demo</title>
+  </head>
+
+  <body>
+    <h1>Example Form</h1>
+
+    <form>
+      <label>Name</label>
+      <input type="text" id="name" />
+
+      <!-- Accessibility issue: error not associated with input -->
+      <div id="error">Name is required</div>
+
+      <!-- Accessibility issue: icon button without label -->
+      <button>🔍</button>
+    </form>
+  </body>
+</html>
