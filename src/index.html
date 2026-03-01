@@ -9,14 +9,15 @@
     <h1>Example Form</h1>
 
     <form>
-      <label>Name</label>
-      <input type="text" id="name" />
+      <!-- Properly associated label -->
+      <label for="name">Name</label>
+      <input type="text" id="name" aria-describedby="name-error" />
 
-      <!-- Accessibility issue: error not associated with input -->
-      <div id="error">Name is required</div>
+      <!-- Error message now associated with input -->
+      <div id="name-error" role="alert">Name is required</div>
 
-      <!-- Accessibility issue: icon button without label -->
-      <button>🔍</button>
+      <!-- Icon button now has accessible name -->
+      <button aria-label="Search">🔍</button>
     </form>
   </body>
 </html>
